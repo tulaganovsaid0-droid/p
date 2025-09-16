@@ -1,0 +1,299 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 100%;
+    width: 85%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #541554;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.header-wrapper {
+    padding-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.rasm {
+    max-width: 600px;
+}
+
+.main-section {
+    background-color: #541554;
+}
+
+.main-wrapper{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.gan{
+    width: 356;
+height: 16;
+top: 643px;
+left: 422px;
+opacity: 1;
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 15.75px;
+letter-spacing: 0.8px;
+text-align: center;
+text-transform: uppercase;
+color: black;
+}
+.hzm{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+.two-column {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  box-sizing: border-box;
+}
+
+.column {
+  width: 45%;
+  background: transparent;
+}
+
+.left {
+  align-self: flex-end;
+}
+
+.right {
+  align-self: flex-start;
+}
+
+h1 {
+  font-size: 2.4rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  line-height: 1.45;
+}
+
+a {
+  color: #1976d2;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .two-column {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 1rem;
+  }
+  .column {
+    width: 100%;
+  }
+}
+.stats-section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.icons-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.primary {
+  background-color: #611f69;
+  color: white;
+}
+
+.secondary {
+  border: 2px solid #611f69;
+  color: #611f69;
+  background-color: transparent;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 30px 0;
+}
+
+.stat h2 {
+  font-size: 2rem;
+  color: #611f69;
+  margin: 0;
+}
+
+.stat p {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.testimonial {
+  font-style: italic;
+  margin: 30px auto;
+  max-width: 600px;
+}
+
+.testimonial footer {
+  font-style: normal;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.link {
+  display: inline-block;
+  margin: 20px 0;
+  color: #1264a3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footnote {
+  font-size: 0.75rem;
+  color: #888;
+  margin-top: 30px;
+}
+.resources-section {
+  padding: 50px 20px;
+  background-color: #f8f4f1;
+  text-align: center;
+}
+
+.resources-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card-purple {
+  background-color: #611f69;
+  color: white;
+}
+
+.card-image img {
+  width: 100%;
+  display: block;
+}
+
+.card-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  color: #888;
+}
+
+.card-purple .card-label {
+  color: #d1b3d6;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin: 0 0 15px;
+  flex-grow: 1;
+}
+
+.card-link {
+  font-weight: bold;
+  text-decoration: none;
+  color: #1264a3;
+  font-size: 0.9rem;
+}
+
+.card-purple .card-link {
+  color: white;
+  text-decoration: underline;
+}
